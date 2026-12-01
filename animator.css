@@ -729,3 +729,45 @@ button.mission-step:disabled { opacity: 0.45; cursor: not-allowed; }
 .wk-chip { padding: 2px 8px; border-radius: 10px; border: 1px solid var(--line); font-size: 11.5px; color: #8790ad; }
 .wk-chip.ok { color: #8fe3a8; border-color: rgba(143, 227, 168, 0.3); }
 .wk-chip.here { box-shadow: 0 0 0 1px var(--warm) inset; }
+
+/* ── Mission Control: where to? ──────────────────────────────────────────── */
+
+.where-to {
+  margin-bottom: 14px;
+  padding: 12px 14px 14px;
+  border: 1px solid #6b5530;
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(255, 207, 138, 0.09), rgba(255, 207, 138, 0.02));
+  box-shadow: 0 0 22px rgba(255, 170, 80, 0.08);
+}
+.where-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.where-title { font-size: 16px; font-weight: 700; color: var(--warm); }
+.where-now { font-size: 12px; color: var(--text); }
+.where-to .lab-preset .drawing-select {
+  padding: 8px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  border-color: #6b5530;
+  background-color: #120f0a;
+  color: #ffe3b8;
+}
+.where-to .lab-label { color: #c9b28c; }
+.dest-label { margin: 12px 0 6px; }
+.dest-chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.dest-chip {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 8px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #0a0e1c;
+  color: var(--text);
+  font: inherit;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.dest-chip:hover:not(:disabled) { border-color: #6b5530; }
+.dest-chip.active { border-color: var(--warm); background: rgba(255, 207, 138, 0.12); color: #ffe3b8; font-weight: 600; }
+.dest-chip:disabled { opacity: 0.45; cursor: not-allowed; }
+.dest-dot { width: 10px; height: 10px; flex-shrink: 0; border-radius: 50%; box-shadow: 0 0 6px rgba(255, 255, 255, 0.15); }
